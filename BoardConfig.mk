@@ -1,4 +1,4 @@
-# Initial board facts from RMX3869 Android 16 stock images and Realme source.
+# RMX3869 / project 23707 facts from Android 15 firmware 15.0.0.940.
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
 TARGET_CPU_VARIANT := cortex-a55
@@ -15,5 +15,5 @@ BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_INCLUDE_DTB_IN_BOOTIMG := false
 
-# Full partition sizes, fstab, recovery, AVB and kernel build settings must be
-# populated from the stock partition map and validated before a ROM build.
+# Partition sizes, fstab, recovery, AVB and matching 6.6.82 kernel build settings
+# still need to be populated from the stock map and validated.
